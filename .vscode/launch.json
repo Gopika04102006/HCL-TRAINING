@@ -1,0 +1,50 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Datetime",
+            "request": "launch",
+            "mainClass": "Datetime",
+            "projectName": "java_f1f7da8a"
+        },
+        {
+            "type": "java",
+            "name": "OptionalPractice",
+            "request": "launch",
+            "mainClass": "OptionalPractice",
+            "projectName": "java_f1f7da8a"
+        },
+        {
+            "type": "java",
+            "name": "Stream",
+            "request": "launch",
+            "mainClass": "Stream",
+            "projectName": "java_f1f7da8a"
+        },
+        {
+            "type": "java",
+            "name": "StreamDemo",
+            "request": "launch",
+            "mainClass": "StreamDemo",
+            "projectName": "java_f1f7da8a"
+        },
+        {
+            "type": "java",
+            "name": "Task",
+            "request": "launch",
+            "mainClass": "Task",
+            "projectName": "java_f1f7da8a"
+        },
+        {
+            "type": "java",
+            "name": "Sream",
+            "request": "launch",
+            "mainClass": "Sream",
+            "projectName": "java_f1f7da8a"
+        }
+    ]
+}
